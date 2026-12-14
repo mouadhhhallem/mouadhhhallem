@@ -81,7 +81,7 @@ I also build smaller experiments in web, mobile, automation, and creative develo
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,php,react,nodejs,nextjs, Symfony,flutter,dart,html,css,git,github,docker,mongodb,mysql&perline=9" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,php,react,nodejs,nextjs,symfony,flutter,dart,html,css,git,github,docker,mongodb,mysql&perline=9" alt="Technology icons" />
 
 </div>
 
