@@ -92,7 +92,7 @@ I also build smaller experiments in web, mobile, automation, and creative develo
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=mouadhhhallem&show_icons=true&hide_border=true&bg_color=071A2F&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouadhhhallem&layout=compact&hide_border=true&bg_color=071A2F&title_color=38BDF8&text_color=E2E8F0" alt="Most used languages" />
 
-<!-- The 3D contribution landscape below is generated and stored in this repository. -->
+
 
 </div>
 
@@ -101,7 +101,7 @@ I also build smaller experiments in web, mobile, automation, and creative develo
 <div align="center">
 
 <!-- Generated daily by the GitHub Actions workflow in this repository -->
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution landscape" />
+<img src="https://raw.githubusercontent.com/mouadhhhallem/mouadhhhallem/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution landscape" />
 
 </div>
 
