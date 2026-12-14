@@ -101,7 +101,7 @@ I also build smaller experiments in web, mobile, automation, and creative develo
 <div align="center">
 
 <!-- Generated daily by the GitHub Actions workflow in this repository -->
-<img src="https://raw.githubusercontent.com/mouadhhhallem/mouadhhhallem/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution landscape" />
+![3D GitHub contribution landscape](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
